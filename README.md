@@ -1,2 +1,2 @@
 # Portfolio-Osint-
-Мои OSINT-исследования, расследования и практические работы по поиску и анализу информации из открытых источников.
+My OSINT research, investigations, and practical projects focused on finding and analyzing publicly available information.
