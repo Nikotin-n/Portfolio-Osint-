@@ -89,7 +89,7 @@
 
 Полная версия расследования с подробным анализом и оценкой доказательств доступна в PDF.
 
-[Download Full GEOINT Report (PDF)](https://github.com/Nikotin-n/Portfolio-Osint-/blob/main/Geoint-001/reports/## Full Investigation Report
+[Download Full GEOINT Report (PDF)](https://github.com/Nikotin-n/Portfolio-Osint-/blob/main/Geoint-001/reports/)## Full Investigation Report
 
 [Download Full GEOINT Report (PDF)](reports/Geoint-001.pdf)
 
