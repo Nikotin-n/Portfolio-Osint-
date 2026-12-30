@@ -50,7 +50,7 @@ Temporal analysis was not performed.
 ## 06. Imagery Analysis
 
 ### IMG-01: Target photograph
-![Target photograph with sticker area highlighted](images/01-target-stickers.jpg)
+![Target photograph with sticker area highlighted](images/01-target-stickers.png)
 
 *Source: Bellingcat challenge photo by Foeke Postma, August 2022. Red frame marks the sticker area.*
 
