@@ -54,7 +54,7 @@ Temporal analysis was outside the scope of this investigation.
 ## 06. Imagery Analysis
 
 ### IMG-01: Original photograph
-![Original photograph](images/01-original.jpg)
+![Original photograph](01-original.jpg)
 
 *Source: Bellingcat challenge photo by Foeke Postma, August 2022.*
 
@@ -69,7 +69,7 @@ Temporal analysis was outside the scope of this investigation.
 Stickers travel with their owners, so they indicate a search area and do not prove a location.
 
 ### IMG-02: Terrain comparison
-![Original with marked area (top) and panorama (bottom)](images/02-terrain-comparison.jpg)
+![Original with marked area (top) and panorama (bottom)](02-terrain-comparison.jpg)
 
 *Top: original photograph with the compared area marked. Bottom: Google Maps photo sphere by Patrick Uhle, July 2021. The forested ridge and valley setting are broadly similar. Viewing angles differ, and the distant skyline is not conclusively matched.*
 
